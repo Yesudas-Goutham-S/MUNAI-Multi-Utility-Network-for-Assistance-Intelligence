@@ -1,0 +1,553 @@
+{
+  "pilot_region": "Velachery-Pallikaranai-Madipakkam",
+  "localities": ["Velachery", "Pallikaranai", "Madipakkam"],
+  "wetland_zones": [
+    {
+      "id": "WET-PAL-01",
+      "name": "Pallikaranai Marshland Ecological Boundary (Not Flood Classification)",
+      "name_ta": "பள்ளிக்கரணை சதுப்புநில எல்லை (வெள்ளப் பகுதியாகக் கருதப்படாது)",
+      "is_flood_zone": false,
+      "note": "Protected Ramsar wetland boundary shown for geographic context only; never auto-classified as flood hazard.",
+      "coordinates": [
+        { "lat": 12.9565, "lng": 80.2145 },
+        { "lat": 12.9572, "lng": 80.2238 },
+        { "lat": 12.9465, "lng": 80.2255 },
+        { "lat": 12.9395, "lng": 80.2202 },
+        { "lat": 12.9428, "lng": 80.2146 }
+      ]
+    }
+  ],
+  "uav_coverage_zones": [
+    {
+      "id": "UAV-COV-VEL",
+      "name": "UAV Alpha Corridor Sweep (Velachery)",
+      "source_id": "UAV-ALPHA-02",
+      "captured_at": "2026-12-01T04:15:00+05:30",
+      "coordinates": [
+        { "lat": 12.9830, "lng": 80.2160 },
+        { "lat": 12.9830, "lng": 80.2265 },
+        { "lat": 12.9735, "lng": 80.2265 },
+        { "lat": 12.9735, "lng": 80.2160 }
+      ]
+    },
+    {
+      "id": "UAV-COV-MAD",
+      "name": "Madipakkam Koot Scout Sector",
+      "source_id": "GROUND-NAVIC-04",
+      "captured_at": "2026-12-01T04:28:00+05:30",
+      "coordinates": [
+        { "lat": 12.9660, "lng": 80.1985 },
+        { "lat": 12.9660, "lng": 80.2050 },
+        { "lat": 12.9605, "lng": 80.2050 },
+        { "lat": 12.9605, "lng": 80.1985 }
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "OBS-VEL-01",
+      "locality": "Velachery",
+      "title": "Simulated UAV Pass: Kaiveli Junction",
+      "title_ta": "மாதிரி UAV ஆய்வு: கைவேலி சந்திப்பு",
+      "observation_type": "surface_flooding",
+      "location": { "lat": 12.9754, "lng": 80.2196 },
+      "water_depth_cm": 54.0,
+      "passability_estimate": "caution",
+      "detection_label": "Simulated surface water pooling along flyover ramp",
+      "severity": "high",
+      "submission_timestamp": "2026-12-01T04:16:00+05:30",
+      "verification_status": "simulated",
+      "human_review_status": "pending",
+      "is_simulated": true,
+      "uncertainty": {
+        "cep_meters": 18.0,
+        "dead_angle_index": 0.62,
+        "confidence": 0.61,
+        "uncertainty_polygon": [
+          { "lat": 12.9760, "lng": 80.2190 },
+          { "lat": 12.9760, "lng": 80.2202 },
+          { "lat": 12.9748, "lng": 80.2202 },
+          { "lat": 12.9748, "lng": 80.2190 }
+        ],
+        "ambiguity_reason": "Flyover deck occludes eastern service lane water line"
+      },
+      "provenance": {
+        "source_id": "UAV-ALPHA-02",
+        "source_type": "uav_optical",
+        "captured_at": "2026-12-01T04:15:00+05:30",
+        "gnss_constellation": "NavIC+GPS",
+        "navic_lock": true,
+        "hdop": 1.1,
+        "sensor_angle_deg": 48.0,
+        "occlusion_factor": 0.58,
+        "notes": "Simulated NavIC+GPS telemetry; flyover shadow creates dead angle on east ramp."
+      }
+    },
+    {
+      "id": "OBS-PAL-01",
+      "locality": "Pallikaranai",
+      "title": "Simulated Thermal Sweep: 200ft Radial Causeway",
+      "title_ta": "மாதிரி வெப்ப ஆய்வு: 200 அடி ரேடியல் தரைப்பாலம்",
+      "observation_type": "surface_flooding",
+      "location": { "lat": 12.9482, "lng": 80.2138 },
+      "water_depth_cm": 72.0,
+      "passability_estimate": "unknown",
+      "detection_label": "Simulated high-turbidity sheet flow across shoulder",
+      "severity": "critical",
+      "submission_timestamp": "2026-12-01T02:20:00+05:30",
+      "verification_status": "simulated",
+      "human_review_status": "pending",
+      "is_simulated": true,
+      "uncertainty": {
+        "cep_meters": 32.0,
+        "dead_angle_index": 0.84,
+        "confidence": 0.42,
+        "uncertainty_polygon": [
+          { "lat": 12.9491, "lng": 80.2128 },
+          { "lat": 12.9491, "lng": 80.2148 },
+          { "lat": 12.9473, "lng": 80.2148 },
+          { "lat": 12.9473, "lng": 80.2128 }
+        ],
+        "ambiguity_reason": "Squall rain & oblique angle obscure shoulder stability"
+      },
+      "provenance": {
+        "source_id": "UAV-THERM-01",
+        "source_type": "uav_thermal",
+        "captured_at": "2026-12-01T02:15:00+05:30",
+        "gnss_constellation": "Multi-GNSS",
+        "navic_lock": false,
+        "hdop": 2.4,
+        "sensor_angle_deg": 62.0,
+        "occlusion_factor": 0.81,
+        "notes": "Stale oblique pass; requires fresh nadir verification."
+      }
+    },
+    {
+      "id": "OBS-MAD-01",
+      "locality": "Madipakkam",
+      "title": "Simulated Ground Scout: Madipakkam Koot Rd",
+      "title_ta": "மாதிரி தரை ஆய்வு: மடிப்பாக்கம் கூட் ரோடு",
+      "observation_type": "clear_corridor",
+      "location": { "lat": 12.9635, "lng": 80.2014 },
+      "water_depth_cm": 18.0,
+      "passability_estimate": "passable",
+      "detection_label": "Simulated passable arterial lane with curb drainage",
+      "severity": "low",
+      "submission_timestamp": "2026-12-01T04:55:00+05:30",
+      "verification_status": "verified",
+      "human_review_status": "approved",
+      "is_simulated": true,
+      "uncertainty": {
+        "cep_meters": 8.0,
+        "dead_angle_index": 0.20,
+        "confidence": 0.90,
+        "uncertainty_polygon": [],
+        "ambiguity_reason": "Minimal curb occlusion behind commercial frontage"
+      },
+      "provenance": {
+        "source_id": "GROUND-NAVIC-04",
+        "source_type": "ground_unit",
+        "captured_at": "2026-12-01T04:50:00+05:30",
+        "gnss_constellation": "NavIC",
+        "navic_lock": true,
+        "hdop": 0.9,
+        "sensor_angle_deg": 12.0,
+        "occlusion_factor": 0.18,
+        "notes": "Simulated ground-unit verification."
+      }
+    },
+    {
+      "id": "OBS-MAD-02",
+      "locality": "Madipakkam",
+      "title": "Simulated Citizen Report: Madipakkam Lake North Bund",
+      "title_ta": "மாதிரி குடிமக்கள் தகவல்: மடிப்பாக்கம் ஏரி வடக்குக் கரை",
+      "observation_type": "drain_overflow",
+      "location": { "lat": 12.9668, "lng": 80.2065 },
+      "water_depth_cm": 48.0,
+      "passability_estimate": "unknown",
+      "detection_label": "Simulated conflicting surplus weir overflow report",
+      "severity": "high",
+      "submission_timestamp": "2026-12-01T03:10:00+05:30",
+      "verification_status": "unverified",
+      "human_review_status": "pending",
+      "is_simulated": true,
+      "uncertainty": {
+        "cep_meters": 40.0,
+        "dead_angle_index": 0.76,
+        "confidence": 0.38,
+        "uncertainty_polygon": [
+          { "lat": 12.9675, "lng": 80.2057 },
+          { "lat": 12.9675, "lng": 80.2073 },
+          { "lat": 12.9661, "lng": 80.2073 },
+          { "lat": 12.9661, "lng": 80.2057 }
+        ],
+        "ambiguity_reason": "Unverified report without nadir imagery; GNSS multipath near apartments"
+      },
+      "provenance": {
+        "source_id": "CITIZEN-NODE-19",
+        "source_type": "citizen_report",
+        "captured_at": "2026-12-01T03:05:00+05:30",
+        "gnss_constellation": "INS-DeadReckoning",
+        "navic_lock": false,
+        "hdop": 4.2,
+        "sensor_angle_deg": 75.0,
+        "occlusion_factor": 0.72,
+        "notes": "Simulated citizen alert; conflicts with upstream gauge."
+      }
+    },
+    {
+      "id": "OBS-MAD-03",
+      "locality": "Madipakkam",
+      "title": "Simulated Gauge Telemetry: Lake Weir Downstream",
+      "title_ta": "மாதிரி அளவி: ஏரி கலிங்கு கீழ்ப்பகுதி",
+      "observation_type": "clear_corridor",
+      "location": { "lat": 12.9663, "lng": 80.2070 },
+      "water_depth_cm": 15.0,
+      "passability_estimate": "passable",
+      "detection_label": "Simulated gauge reports normal weir crest",
+      "severity": "low",
+      "submission_timestamp": "2026-12-01T04:40:00+05:30",
+      "verification_status": "simulated",
+      "human_review_status": "pending",
+      "is_simulated": true,
+      "uncertainty": {
+        "cep_meters": 14.0,
+        "dead_angle_index": 0.35,
+        "confidence": 0.74,
+        "uncertainty_polygon": [],
+        "ambiguity_reason": "Conflicting passability estimate vs OBS-MAD-02 within 90m"
+      },
+      "provenance": {
+        "source_id": "GAUGE-MAD-02",
+        "source_type": "gauge_telemetry",
+        "captured_at": "2026-12-01T04:38:00+05:30",
+        "gnss_constellation": "Multi-GNSS",
+        "navic_lock": false,
+        "hdop": 1.6,
+        "sensor_angle_deg": 0.0,
+        "occlusion_factor": 0.15,
+        "notes": "Conflicts with citizen report OBS-MAD-02."
+      }
+    }
+  ],
+  "hazards": [
+    {
+      "id": "HAZ-VEL-01",
+      "locality": "Velachery",
+      "hazard_type": "substation_inundation",
+      "severity": "critical",
+      "title": "Simulated Hazard: Velachery East 33kV Substation",
+      "title_ta": "மாதிரி அபாயம்: வேளச்சேரி கிழக்கு 33kV துணை மின்நிலையம்",
+      "location": { "lat": 12.9789, "lng": 80.2238 },
+      "radius_meters": 85.0,
+      "confirmed": true,
+      "is_simulated": true,
+      "uncertainty": {
+        "cep_meters": 12.0,
+        "dead_angle_index": 0.31,
+        "confidence": 0.84,
+        "uncertainty_polygon": [],
+        "ambiguity_reason": "Perimeter wall blocks visual view of inner transformer bay"
+      },
+      "affected_road_ids": ["RD-VEL-02"]
+    },
+    {
+      "id": "HAZ-PAL-01",
+      "locality": "Pallikaranai",
+      "hazard_type": "flash_flood",
+      "severity": "high",
+      "title": "Simulated Suspected Flood: 200ft Radial Causeway",
+      "title_ta": "மாதிரி சந்தேக வெள்ளம்: 200 அடி ரேடியல் தரைப்பாலம்",
+      "location": { "lat": 12.9482, "lng": 80.2138 },
+      "radius_meters": 110.0,
+      "confirmed": false,
+      "is_simulated": true,
+      "uncertainty": {
+        "cep_meters": 32.0,
+        "dead_angle_index": 0.84,
+        "confidence": 0.42,
+        "uncertainty_polygon": [],
+        "ambiguity_reason": "Suspected sheet flow on roadway; wetland itself not classified as flood"
+      },
+      "affected_road_ids": ["RD-PAL-01"]
+    },
+    {
+      "id": "HAZ-MAD-01",
+      "locality": "Madipakkam",
+      "hazard_type": "drain_overflow",
+      "severity": "moderate",
+      "title": "Simulated Suspected Overflow: Madipakkam Lake North",
+      "title_ta": "மாதிரி சந்தேக வழிந்தோடல்: மடிப்பாக்கம் ஏரி வடக்கு",
+      "location": { "lat": 12.9668, "lng": 80.2065 },
+      "radius_meters": 90.0,
+      "confirmed": false,
+      "is_simulated": true,
+      "uncertainty": {
+        "cep_meters": 40.0,
+        "dead_angle_index": 0.76,
+        "confidence": 0.38,
+        "uncertainty_polygon": [],
+        "ambiguity_reason": "Conflicting citizen report vs gauge telemetry"
+      },
+      "affected_road_ids": ["RD-MAD-02"]
+    }
+  ],
+  "road_segments": [
+    {
+      "id": "RD-VEL-01",
+      "name": "Velachery Main Rd (Vijayanagar – Kaiveli)",
+      "name_ta": "வேளச்சேரி பிரதான சாலை (விஜயநகர் – கைவேலி)",
+      "locality": "Velachery",
+      "from_node": "N_VEL_VIJ",
+      "to_node": "N_VEL_KAIVELI",
+      "coordinates": [
+        { "lat": 12.9815, "lng": 80.2180 },
+        { "lat": 12.9784, "lng": 80.2189 },
+        { "lat": 12.9754, "lng": 80.2196 }
+      ],
+      "length_m": 740.0,
+      "status": "restricted",
+      "flood_risk": 0.52,
+      "uncertainty_score": 0.62,
+      "is_critical_corridor": true,
+      "evidence_ref": "OBS-VEL-01",
+      "simulated_closed": false,
+      "is_simulated": true
+    },
+    {
+      "id": "RD-VEL-02",
+      "name": "Velachery Bypass – MRTS Relief Hub",
+      "name_ta": "வேளச்சேரி புறவழி – MRTS நிவாரண மையம்",
+      "locality": "Velachery",
+      "from_node": "N_VEL_VIJ",
+      "to_node": "N_VEL_MRTS",
+      "coordinates": [
+        { "lat": 12.9815, "lng": 80.2180 },
+        { "lat": 12.9798, "lng": 80.2218 },
+        { "lat": 12.9776, "lng": 80.2252 }
+      ],
+      "length_m": 920.0,
+      "status": "open",
+      "flood_risk": 0.38,
+      "uncertainty_score": 0.31,
+      "is_critical_corridor": true,
+      "evidence_ref": "HAZ-VEL-01",
+      "simulated_closed": false,
+      "is_simulated": true
+    },
+    {
+      "id": "RD-VEL-ALT",
+      "name": "Velachery East Bypass Loop (Kaiveli – MRTS)",
+      "name_ta": "வேளச்சேரி கிழக்கு மாற்று சாலை (கைவேலி – MRTS)",
+      "locality": "Velachery",
+      "from_node": "N_VEL_KAIVELI",
+      "to_node": "N_VEL_MRTS",
+      "coordinates": [
+        { "lat": 12.9754, "lng": 80.2196 },
+        { "lat": 12.9758, "lng": 80.2232 },
+        { "lat": 12.9776, "lng": 80.2252 }
+      ],
+      "length_m": 880.0,
+      "status": "open",
+      "flood_risk": 0.25,
+      "uncertainty_score": 0.28,
+      "is_critical_corridor": false,
+      "evidence_ref": "SIM-ROAD-FIXTURE",
+      "simulated_closed": false,
+      "is_simulated": true
+    },
+    {
+      "id": "RD-VEL-MAD",
+      "name": "Velachery – Madipakkam Inner Link",
+      "name_ta": "வேளச்சேரி – மடிப்பாக்கம் உள் இணைப்பு",
+      "locality": "Velachery",
+      "from_node": "N_VEL_KAIVELI",
+      "to_node": "N_MAD_LAKE",
+      "coordinates": [
+        { "lat": 12.9754, "lng": 80.2196 },
+        { "lat": 12.9712, "lng": 80.2128 },
+        { "lat": 12.9668, "lng": 80.2065 }
+      ],
+      "length_m": 1680.0,
+      "status": "open",
+      "flood_risk": 0.35,
+      "uncertainty_score": 0.55,
+      "is_critical_corridor": true,
+      "evidence_ref": "SIM-ROAD-FIXTURE",
+      "simulated_closed": false,
+      "is_simulated": true
+    },
+    {
+      "id": "RD-MAD-01",
+      "name": "Madipakkam Koot Rd – Lake Spine",
+      "name_ta": "மடிப்பாக்கம் கூட் ரோடு – ஏரி சாலை",
+      "locality": "Madipakkam",
+      "from_node": "N_MAD_KOOT",
+      "to_node": "N_MAD_LAKE",
+      "coordinates": [
+        { "lat": 12.9635, "lng": 80.2014 },
+        { "lat": 12.9652, "lng": 80.2039 },
+        { "lat": 12.9668, "lng": 80.2065 }
+      ],
+      "length_m": 690.0,
+      "status": "open",
+      "flood_risk": 0.22,
+      "uncertainty_score": 0.20,
+      "is_critical_corridor": false,
+      "evidence_ref": "OBS-MAD-01",
+      "simulated_closed": false,
+      "is_simulated": true
+    },
+    {
+      "id": "RD-MAD-02",
+      "name": "Madipakkam Lake Bund – Pallikaranai N",
+      "name_ta": "மடிப்பாக்கம் ஏரிக்கரை – பள்ளிக்கரணை வடக்கு",
+      "locality": "Madipakkam",
+      "from_node": "N_MAD_LAKE",
+      "to_node": "N_PAL_MARSH_N",
+      "coordinates": [
+        { "lat": 12.9668, "lng": 80.2065 },
+        { "lat": 12.9612, "lng": 80.2098 },
+        { "lat": 12.9554, "lng": 80.2122 }
+      ],
+      "length_m": 1410.0,
+      "status": "uncertain",
+      "flood_risk": 0.61,
+      "uncertainty_score": 0.76,
+      "is_critical_corridor": true,
+      "evidence_ref": "OBS-MAD-02",
+      "simulated_closed": false,
+      "is_simulated": true
+    },
+    {
+      "id": "RD-MAD-PAL-ALT",
+      "name": "Medavakkam West Alternate (Koot Rd – Kamakshi)",
+      "name_ta": "மேடவாக்கம் மேற்கு மாற்று சாலை (கூட் ரோடு – காமாக்ஷி)",
+      "locality": "Madipakkam",
+      "from_node": "N_MAD_KOOT",
+      "to_node": "N_PAL_KAMAKSHI",
+      "coordinates": [
+        { "lat": 12.9635, "lng": 80.2014 },
+        { "lat": 12.9510, "lng": 80.2045 },
+        { "lat": 12.9396, "lng": 80.2175 }
+      ],
+      "length_m": 3250.0,
+      "status": "open",
+      "flood_risk": 0.24,
+      "uncertainty_score": 0.30,
+      "is_critical_corridor": false,
+      "evidence_ref": "SIM-ROAD-FIXTURE",
+      "simulated_closed": false,
+      "is_simulated": true
+    },
+    {
+      "id": "RD-PAL-01",
+      "name": "Pallikaranai 200ft Radial Causeway",
+      "name_ta": "பள்ளிக்கரணை 200 அடி ரேடியல் தரைப்பாலம்",
+      "locality": "Pallikaranai",
+      "from_node": "N_PAL_MARSH_N",
+      "to_node": "N_PAL_CAUSEWAY",
+      "coordinates": [
+        { "lat": 12.9554, "lng": 80.2122 },
+        { "lat": 12.9518, "lng": 80.2130 },
+        { "lat": 12.9482, "lng": 80.2138 }
+      ],
+      "length_m": 830.0,
+      "status": "uncertain",
+      "flood_risk": 0.82,
+      "uncertainty_score": 0.84,
+      "is_critical_corridor": true,
+      "evidence_ref": "OBS-PAL-01",
+      "simulated_closed": false,
+      "is_simulated": true
+    },
+    {
+      "id": "RD-PAL-02",
+      "name": "Pallikaranai Causeway – Kamakshi Hospital",
+      "name_ta": "பள்ளிக்கரணை தரைப்பாலம் – காமாக்ஷி மருத்துவமனை",
+      "locality": "Pallikaranai",
+      "from_node": "N_PAL_CAUSEWAY",
+      "to_node": "N_PAL_KAMAKSHI",
+      "coordinates": [
+        { "lat": 12.9482, "lng": 80.2138 },
+        { "lat": 12.9435, "lng": 80.2156 },
+        { "lat": 12.9396, "lng": 80.2175 }
+      ],
+      "length_m": 1050.0,
+      "status": "restricted",
+      "flood_risk": 0.56,
+      "uncertainty_score": 0.58,
+      "is_critical_corridor": true,
+      "evidence_ref": "SIM-ROAD-FIXTURE",
+      "simulated_closed": false,
+      "is_simulated": true
+    }
+  ],
+  "communities": [
+    {
+      "id": "COM-VEL-01",
+      "name": "Velachery MRTS Relief Hub",
+      "name_ta": "வேளச்சேரி MRTS நிவாரண முகாம்",
+      "locality": "Velachery",
+      "category": "shelter",
+      "location": { "lat": 12.9776, "lng": 80.2252 },
+      "population_at_risk": 4200,
+      "vulnerability_index": 0.35,
+      "nearest_node": "N_VEL_MRTS",
+      "isolation_risk": 0.15,
+      "access_status": "reachable"
+    },
+    {
+      "id": "COM-VEL-02",
+      "name": "Kaiveli Low-Lying Ward 178",
+      "name_ta": "கைவேலி தாழ்வான பகுதி வார்டு 178",
+      "locality": "Velachery",
+      "category": "residential_ward",
+      "location": { "lat": 12.9750, "lng": 80.2192 },
+      "population_at_risk": 7800,
+      "vulnerability_index": 0.78,
+      "nearest_node": "N_VEL_KAIVELI",
+      "isolation_risk": 0.42,
+      "access_status": "reachable"
+    },
+    {
+      "id": "COM-MAD-01",
+      "name": "Madipakkam Lake North Colony",
+      "name_ta": "மடிப்பாக்கம் ஏரி வடக்கு காலனி",
+      "locality": "Madipakkam",
+      "category": "residential_ward",
+      "location": { "lat": 12.9672, "lng": 80.2061 },
+      "population_at_risk": 6400,
+      "vulnerability_index": 0.74,
+      "nearest_node": "N_MAD_LAKE",
+      "isolation_risk": 0.52,
+      "access_status": "degraded"
+    },
+    {
+      "id": "COM-PAL-01",
+      "name": "Pallikaranai Marsh Ward 188",
+      "name_ta": "பள்ளிக்கரணை சதுப்புநில வார்டு 188",
+      "locality": "Pallikaranai",
+      "category": "residential_ward",
+      "location": { "lat": 12.9486, "lng": 80.2144 },
+      "population_at_risk": 5300,
+      "vulnerability_index": 0.89,
+      "nearest_node": "N_PAL_CAUSEWAY",
+      "isolation_risk": 0.76,
+      "access_status": "uncertain"
+    },
+    {
+      "id": "COM-PAL-02",
+      "name": "Kamakshi Hospital & Staging Hub",
+      "name_ta": "காமாக்ஷி மருத்துவமனை & நிவாரண மையம்",
+      "locality": "Pallikaranai",
+      "category": "clinic",
+      "location": { "lat": 12.9396, "lng": 80.2175 },
+      "population_at_risk": 2900,
+      "vulnerability_index": 0.40,
+      "nearest_node": "N_PAL_KAMAKSHI",
+      "isolation_risk": 0.20,
+      "access_status": "reachable"
+    }
+  ]
+}
